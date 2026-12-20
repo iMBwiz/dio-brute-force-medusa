@@ -73,8 +73,8 @@ Fui conferir no navegador. Quando o login dava errado, aparecia a mensagem "Logi
 
 
 
-**html
-<div class="message">Login failed</div>**
+html
+<div class="message">Login failed</div>
 
 
 Das combinações que testei manualmente, só consegui entrar com a conta padrão do DVWA, 'admin'.
